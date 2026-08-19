@@ -1,0 +1,289 @@
+<!-- Jamming Traffic -->
+<div class="container jt-game">
+  <div class="row">
+    <div class="col-lg-12 text-center">
+      <h2 class="section-heading text-uppercase">{{ site.data.sitetext[site.locale].jamming-traffic.title | markdownify | default: "Jamming Traffic" }}</h2>
+      <p class="jt-tagline">A board game about going on a roadtrip and getting stuck in traffic.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12">
+      <div class="jt-frame">
+        <iframe
+          src="{{ site.url }}/assets/games/jamming-traffic/index.html"
+          title="Jamming Traffic"
+          loading="lazy"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Rules -- reuses the publications section's expandable-box cards (_sass/layout/_publications.scss)
+     and click-to-expand behaviour (assets/js/slide_with_auto_height.js, wired up for any
+     .expandable-box on the page) rather than a bespoke card style. -->
+<div class="container publications jt-rules">
+  <div class="row">
+    <div class="col-lg-12 text-center">
+      <h2 class="section-heading text-uppercase">Rules</h2>
+      <p class="jt-tagline">2&ndash;10 players &middot; roll, drive, and be first to visit every town</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12">
+      <p class="jt-overview">Hop in your car and hit the road. Jamming Traffic sets you on a journey to
+      visit all nearby sights, though not without adversity. Roll the dice, dodge the traffic, and see
+      how far you can get before anyone else does.</p>
+
+      <div class="expandable-boxes">
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading"><span style="font-weight: 400;">01 &middot; </span>The Board</h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>The board is a map of towns, joined by roads. Cars queue up along the roads &mdash;
+                  steering them from town to town is the whole game.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading"><span style="font-weight: 400;">02 &middot; </span>Setting Up</h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>Anywhere from 2 to 10 people can play. Each player picks a home town and with it
+                  the car of the same colour.</p>
+                  <p>Every road starts with 2 neutral cars on it. To begin your journey replace one of
+                  the neutral cars neighbouring your home town with your car.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading"><span style="font-weight: 400;">03 &middot; </span>Taking Your Turn</h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>On your turn, roll the two dice. Most faces show a number, which when added give
+                  you the number of cars you can move. The remaining faces allow you to place a
+                  roundabout or a one-way road.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading"><span style="font-weight: 400;">04 &middot; </span>Moving a Car</h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>Cars queue up along the roads. You can only grab a car that's sitting at one end of
+                  a road, right next to a town, and move it through the town to a neighbouring road
+                  behind any cars on that road.</p>
+                  <p>You can only move your own car or a neutral car, not an opponent's. Opponents' cars
+                  only move when a traffic jam pushes them along.</p>
+                  <p>However, the rules of traffic must be followed at all times. That includes
+                  roundabout, one way streets, a traffic jams.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading"><span style="font-weight: 400;">05 &middot; </span>Traffic Jams</h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>Roads only have room for three cars. If a fourth ever ends up on one, that's a jam
+                  and it clears itself. The car at the far end gets pushed off and straight onto the
+                  next road, automatically, at no cost to your turn. If that pushes some other road past
+                  its limit, too, the jam keeps rippling outward until every road is back down to three
+                  or fewer cars.</p>
+                  <div class="jt-callout">
+                    <p class="jt-callout-label">Tip</p>
+                    <p>Traffic jams can loop around cascading endlessly. This can fast forward your car
+                    instantly to anywhere on the loop.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading">
+              <span style="font-weight: 400;">06 &middot; </span>Roundabouts
+              <svg class="jt-icon-inline" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M 36.42,24.40 A 17,17 0 0 1 15.60,36.42" stroke="#868e96" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 7.98,32.02 A 17,17 0 0 1 7.98,7.98" stroke="#868e96" stroke-width="3" stroke-linecap="round"/>
+                <path d="M 15.60,3.58 A 17,17 0 0 1 36.42,15.60" stroke="#868e96" stroke-width="3" stroke-linecap="round"/>
+                <g fill="#212529">
+                  <polygon points="14.82,39.32 8.84,34.61 16.38,33.52"/>
+                  <polygon points="5.86,5.86 12.93,3.03 10.10,10.10"/>
+                  <polygon points="39.32,14.82 38.23,22.36 33.52,16.38"/>
+                </g>
+              </svg>
+            </h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>When you roll a roundabout, choose a direction (clockwise or anti-clockwise) and
+                  place it on a town before moving any cars.</p>
+                  <p>From then on, any car passing through that town must take the very next (legal)
+                  exit road going in that direction. This applies whether you're steering it yourself or
+                  a jam is forcing it through. There's no picking a different road once a roundabout is
+                  in place.</p>
+                  <p>Only one roundabout exists at a time. Roll a new one, and the old one is gone.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading">
+              <span style="font-weight: 400;">07 &middot; </span>One&#8209;Way Roads
+              <svg class="jt-icon-inline" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="34" height="34" rx="4" stroke="#868e96" stroke-width="2"/>
+                <path d="M9 20 H27" stroke="#212529" stroke-width="3" stroke-linecap="round"/>
+                <polygon points="26,13 33,20 26,27" fill="#212529"/>
+              </svg>
+            </h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>When you roll a one-way road, place it on a road to turn it into a one-way road in
+                  either direction. Do this before moving any cars.</p>
+                  <p>Once it's placed, that road only works one way. Cars can only enter from one end
+                  and leave from the other, never the reverse.</p>
+                  <p>Just like the roundabout, only one exists at a time, and placing a new one clears
+                  the old one.</p>
+                  <div class="jt-callout">
+                    <p class="jt-callout-label">Illegal Manoeuvre</p>
+                    <p>A roundabout cannot send you down a one-way road in the wrong direction. Instead,
+                    the next exit (in the direction of the roundabout) must be taken.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="expandable-box">
+          <div class="container" style="margin-bottom: 12px">
+            <h6 class="subheading"><span style="font-weight: 400;">08 &middot; </span>Winning</h6>
+          </div>
+          <div class="contents" data-collapsed="true">
+            <div class="container">
+              <div class="row justify-content-center">
+                <div class="col-lg-12">
+                  <p>Whichever car first manages to visit all town other than their starting town wins
+                  the game. To visit a town you must pass through it with your car.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="jt-footer">Safe travels.</p>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Card look, hover lift, and click-to-expand all come from the site's own .publications /
+     .expandable-box(es) rules (_sass/layout/_publications.scss) and slide_with_auto_height.js --
+     everything below is just the parts that section doesn't already provide. */
+
+  .jt-game { margin-bottom: 24px; }
+
+  .jt-tagline {
+    color: #868e96; /* $gray-600, _sass/base/_variables.scss */
+    font-style: italic;
+  }
+
+  .jt-frame {
+    width: 100%;
+    max-width: 720px;
+    aspect-ratio: 1 / 1;
+    margin: 24px auto 16px;
+    border: 1px solid #e9ecef; /* $gray-200 */
+    box-shadow: 0 6px 24px rgba(33, 37, 41, 0.12); /* tinted with $gray-900 */
+  }
+  .jt-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0 none;
+  }
+
+  .jt-rules .section-heading { margin-top: 0; margin-bottom: 8px; }
+
+  .jt-overview {
+    max-width: 700px;
+    margin: 0 auto 30px;
+  }
+
+  .jt-icon-inline {
+    width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    margin-left: 6px;
+  }
+
+  .jt-callout {
+    background: color-mix(in srgb, {{ site.data.style.yellow | default: "#fed136" }} 18%, white);
+    border: 1px solid color-mix(in srgb, {{ site.data.style.yellow | default: "#fed136" }} 55%, white);
+    border-radius: 6px;
+    padding: 18px 22px;
+    margin: 16px 0 0;
+  }
+  .jt-callout p:last-child { margin-bottom: 0; }
+  .jt-callout-label {
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #a5760a; /* darkened $yellow for AA contrast on the tinted callout background */
+    margin: 0 0 8px;
+  }
+
+  .jt-footer {
+    text-align: center;
+    color: #868e96; /* $gray-600 */
+    font-style: italic;
+    margin: 30px 0 0;
+  }
+</style>

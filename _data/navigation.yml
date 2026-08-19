@@ -28,6 +28,9 @@ en: &DEFAULT_EN
     - title: "Olympiad Problems"
       url: /olymp
       section: olymp
+    - title: "Jamming Traffic"
+      url: /jamming-traffic
+      section: jamming-traffic
 #    - title: "Contact"
 #      section: contact
 #    - title: "Test"
