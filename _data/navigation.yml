@@ -25,7 +25,7 @@ en: &DEFAULT_EN
     - title: "Teaching"
       url: /teaching
       section: teaching
-    - title: "Olympiad Problems"
+    - title: "Olympiad"
       url: /olymp
       section: olymp
     - title: "Jamming Traffic"
